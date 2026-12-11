@@ -4043,7 +4043,7 @@
 4042	154	684	Demodice	Demodice	Sun	TRUE	TRUE	FALSE	FALSE	FALSE		Plutus, Asbolus	Styx
 4043	154	684	Alpha Demodice	Demodice	Alien world	FALSE	FALSE	FALSE	FALSE	FALSE			Styx
 4044	154	684	Beta Demodice	Demodice	Inferno	FALSE	TRUE	FALSE	FALSE	FALSE			Styx
-4045	154	684	Chi Demodice	Demodice	Barren rock	FALSE	FALSE	FALSE	FALSE	FALSE	moon		Styx
+4045	154	684	Chi Demodice	Demodice	Barren rock	FALSE	FALSE	FALSE	TRUE	FALSE	moon		Styx
 4046	154	684	Delta Demodice	Demodice	Frozen wasteland	FALSE	FALSE	FALSE	TRUE	FALSE			Styx
 4047	154	684	Outlet 5133.22427	Demodice	Gus's Gas	FALSE	FALSE	FALSE	FALSE	FALSE			Styx
 4048	154	684	Zeta Demodice	Demodice	Gas giant	FALSE	FALSE	FALSE	FALSE	FALSE			Styx
@@ -6088,7 +6088,7 @@
 6087	768	851	Mu Aparctias	Aparctias	Frozen wasteland	FALSE	FALSE	FALSE	TRUE	FALSE			Xuthus
 6088	768	851	Aparctias dealership	Aparctias	Heroware	FALSE	FALSE	FALSE	FALSE	FALSE			Xuthus
 6089	768	851	Omega Aparctias	Aparctias	Alien world	FALSE	FALSE	TRUE	FALSE	FALSE			Xuthus
-6090	768	851	Outlet 25483.27904	Aparctias	Gus's Gas	FALSE	FALSE	FALSE	FALSE	FALSE			Xuthus
+6090	768	851	Outlet 25483.27904	Aparctias	Gus's Gas	FALSE	FALSE	FALSE	FALSE	FALSE	Galactic Party 2026 location		Xuthus
 6091	757	811	Schoeneus	Schoeneus	Sun	TRUE	TRUE	FALSE	FALSE	FALSE		Orestheus	Xuthus
 6092	757	811	Alpha Schoeneus	Schoeneus	Gas giant	FALSE	FALSE	FALSE	FALSE	FALSE			Xuthus
 6093	757	811	Restaurant #2119	Schoeneus	Space Burger	FALSE	FALSE	FALSE	FALSE	FALSE			Xuthus
