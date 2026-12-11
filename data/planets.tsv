@@ -4043,7 +4043,7 @@
 4042	154	684	Demodice	Demodice	Sun	TRUE	TRUE	FALSE	FALSE	FALSE		Plutus, Asbolus	Styx
 4043	154	684	Alpha Demodice	Demodice	Alien world	FALSE	FALSE	FALSE	FALSE	FALSE			Styx
 4044	154	684	Beta Demodice	Demodice	Inferno	FALSE	TRUE	FALSE	FALSE	FALSE			Styx
-4045	154	684	Chi Demodice	Demodice	Barren rock	FALSE	FALSE	FALSE	TRUE	FALSE	moon		Styx
+4045	154	684	Chi Demodice	Demodice	Barren rock	FALSE	FALSE	TRUE	FALSE	FALSE	moon		Styx
 4046	154	684	Delta Demodice	Demodice	Frozen wasteland	FALSE	FALSE	FALSE	TRUE	FALSE			Styx
 4047	154	684	Outlet 5133.22427	Demodice	Gus's Gas	FALSE	FALSE	FALSE	FALSE	FALSE			Styx
 4048	154	684	Zeta Demodice	Demodice	Gas giant	FALSE	FALSE	FALSE	FALSE	FALSE			Styx
